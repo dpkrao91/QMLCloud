@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Quantum Machine Learning for Cloud Workload Forecasting"
+message: "If you use this software or benchmark, please cite it as below."
+type: software
+authors:
+  - family-names: "Author"
+    given-names: "First"
+version: 1.0.0
+date-released: 2026-06-24
+license: MIT
+keywords:
+  - quantum machine learning
+  - variational quantum circuits
+  - cloud computing
+  - workload forecasting

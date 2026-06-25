@@ -1,0 +1,43 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.5-x86_64-with-glibc2.39",
+  "numpy": "2.4.4",
+  "pennylane": "0.45.0",
+  "torch": "2.12.1+cu130",
+  "sklearn": "1.8.0",
+  "statsmodels": "0.14.6",
+  "pandas": "3.0.2",
+  "args": {
+    "n_days": 21.0,
+    "data_seed": 7,
+    "lookback": 6,
+    "horizon": 1,
+    "train_sizes": [
+      50,
+      100,
+      200,
+      400,
+      600
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "models": [
+      "VQC",
+      "LSTM",
+      "Ridge",
+      "QKernel"
+    ],
+    "test_cap": 250,
+    "qk_train_cap": 300,
+    "vqc_layers": 3,
+    "vqc_epochs": 70,
+    "vqc_lr": 0.05,
+    "lstm_hidden": 32,
+    "lstm_epochs": 150,
+    "lstm_lr": 0.01,
+    "out": "results/data_efficiency.csv"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "python": "3.12.3",
+  "platform": "Linux-6.18.5-x86_64-with-glibc2.39",
+  "numpy": "2.4.4",
+  "pennylane": "0.45.0",
+  "torch": "2.12.1+cu130",
+  "sklearn": "1.8.0",
+  "statsmodels": "0.14.6",
+  "pandas": "3.0.2",
+  "args": {
+    "dataset": "synthetic",
+    "data_path": null,
+    "n_days": 21.0,
+    "n_vms": 1,
+    "data_seed": 7,
+    "lookback": 6,
+    "horizons": [
+      1,
+      3,
+      6
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "models": [
+      "VQC",
+      "QKernel",
+      "LSTM",
+      "ARIMA",
+      "Ridge",
+      "Persistence"
+    ],
+    "test_cap": 250,
+    "train_cap": 600,
+    "qk_train_cap": 200,
+    "vqc_layers": 3,
+    "vqc_epochs": 70,
+    "vqc_lr": 0.05,
+    "lstm_hidden": 32,
+    "lstm_epochs": 150,
+    "lstm_lr": 0.01,
+    "arima_order": [
+      2,
+      0,
+      2
+    ],
+    "arima_refit": 24,
+    "out": "results/benchmark.csv"
+  },
+  "n_samples": 6048,
+  "source": "synthetic-bitbrains-calibrated"
+}
